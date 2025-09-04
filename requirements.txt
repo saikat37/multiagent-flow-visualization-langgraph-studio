@@ -1,0 +1,9 @@
+langgraph
+langchain
+langchain-community
+langchain_langsmith
+
+
+langgraph-cli[inmem]
+langchain_openai
+

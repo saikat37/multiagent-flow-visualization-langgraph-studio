@@ -1,0 +1,7 @@
+{
+    "dependencies": ["."],
+    "graphs": {
+        "property_search": "./app.py:workflow"
+    },
+    "env": "../.env"
+}
